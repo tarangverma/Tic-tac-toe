@@ -98,7 +98,7 @@ const GamePage: React.FC = () => {
                 </div>
               </div>
 
-              {currentGame?.status === 'finished' && (
+              {(currentGame as any)?.status === 'finished' && (
                 <div className="mb-3">
                   <div className="text-secondary mb-1">Result</div>
                   <div>

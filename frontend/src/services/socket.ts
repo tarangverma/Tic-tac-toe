@@ -166,7 +166,6 @@
 // export default new SocketService();
 import { io, Socket } from "socket.io-client";
 import {
-  type Game,
   type GameFoundEvent,
   type GameStateEvent,
   type ErrorEvent,
@@ -176,7 +175,7 @@ import {
 
 class SocketService {
   private socket: Socket | null = null;
-  private token: string | null = null;
+  public token: string | null = null;
   private isConnecting: boolean = false;
 
   connect(token: string): Promise<void> {

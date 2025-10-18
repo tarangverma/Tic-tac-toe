@@ -1,5 +1,5 @@
 import axios, {type AxiosResponse } from "axios";
-import { type AuthResponse, type User, type LeaderboardResponse, type ApiError } from "../types/index";
+import { type AuthResponse, type User, type LeaderboardResponse } from "../types/index";
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:3001";
 

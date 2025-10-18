@@ -17,12 +17,6 @@ const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ children }) =
   return <>{children}</>;
 };
 
-// Auth Route component (redirect if already authenticated)
-const AuthRoute: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  // This will be handled by individual components
-  return <>{children}</>;
-};
-
 function App() {
   return (
     <Router>
