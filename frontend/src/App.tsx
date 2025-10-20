@@ -70,7 +70,7 @@ function App() {
               color: 'var(--text-secondary)'
             }}>
               <p>
-                🎮 Tic-Tac-Toe Multiplayer | Built with React & Node.js
+                🎮 Tic-Tac-Toe Multiplayer | Built by ♥ Tarang Verma
               </p>
             </footer>
           </div>
